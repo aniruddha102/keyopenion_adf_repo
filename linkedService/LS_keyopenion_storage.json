@@ -1,0 +1,10 @@
+{
+	"name": "LS_keyopenion_storage",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://keyopenionstorage.dfs.core.windows.net/"
+		}
+	}
+}
