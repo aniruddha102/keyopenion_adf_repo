@@ -1,0 +1,10 @@
+{
+	"name": "kyvlt_keyopenion",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://keyvaultkeyopenion.vault.azure.net/"
+		}
+	}
+}
