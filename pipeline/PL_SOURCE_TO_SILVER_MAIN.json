@@ -49,6 +49,7 @@
 						"value": "@activity('Lookup_read_source_table_list').output.value",
 						"type": "Expression"
 					},
+					"isSequential": false,
 					"activities": [
 						{
 							"name": "Set variable1",
