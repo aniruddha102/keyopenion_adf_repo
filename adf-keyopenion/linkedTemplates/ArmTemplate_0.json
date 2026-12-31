@@ -248,7 +248,7 @@
 							{
 								"activity": "Lookup_read_source_table_list",
 								"dependencyConditions": [
-									"Skipped"
+									"Succeeded"
 								]
 							}
 						],
@@ -258,6 +258,7 @@
 								"value": "@activity('Lookup_read_source_table_list').output.value",
 								"type": "Expression"
 							},
+							"isSequential": false,
 							"activities": [
 								{
 									"name": "Set variable1",
@@ -271,7 +272,7 @@
 									"typeProperties": {
 										"variableName": "test",
 										"value": {
-											"value": "@item().table_id",
+											"value": "@string(item().table_id)",
 											"type": "Expression"
 										}
 									}
