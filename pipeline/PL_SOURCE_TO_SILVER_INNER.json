@@ -141,7 +141,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/keyopenion-repo/keyopenion_repo_db/landing to bronze",
+					"notebookPath": "/keyopenion-repo/keyopenion_repo_db/landing to  bronze_01",
 					"baseParameters": {
 						"landing_timestamp": {
 							"value": "@variables('start_time')",
