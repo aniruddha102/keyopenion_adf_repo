@@ -28,6 +28,9 @@
 		},
 		"kyvlt_keyopenion_properties_typeProperties_baseUrl": {
 			"value": "https://keyvaultkeyopenion.vault.azure.net/"
+		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1231-071532-6qmh8g4b"
 		}
 	}
 }
