@@ -5,6 +5,15 @@
 		"factoryName": {
 			"value": "adf-keyopenion"
 		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "keyopenion.database.windows.net"
+		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "sql_db_for_keyopenion_metadatadriven"
+		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "Navya"
+		},
 		"LS_keyopenion_storage_properties_typeProperties_url": {
 			"value": "https://keyopenionstorage.dfs.core.windows.net/"
 		},
