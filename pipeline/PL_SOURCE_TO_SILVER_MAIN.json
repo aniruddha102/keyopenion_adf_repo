@@ -46,7 +46,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"items": {
-						"value": "@activity('Lookup_read_source_table_list').output.value",
+						"value": "@activity('Lookup_read_source_table_list').output",
 						"type": "Expression"
 					},
 					"isSequential": false,
@@ -160,7 +160,7 @@
 			},
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a7"
+				"defaultValue": "a9"
 			}
 		},
 		"variables": {
