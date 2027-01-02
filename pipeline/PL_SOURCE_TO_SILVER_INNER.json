@@ -431,7 +431,7 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"folder": {
-													"value": "@activity('Lookup_Read_table_details').output.firstRow_source_path",
+													"value": "@activity('Lookup_Read_table_details').output.firstRow.source_path",
 													"type": "Expression"
 												},
 												"container": "source"
